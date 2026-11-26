@@ -51,10 +51,14 @@ Economics, István Széchenyi Economics and Management Doctoral School, Universi
 All participants received written study information and gave written informed consent before
 participation, including separate consent for audio recording. Participation was voluntary, with the
 right to withdraw at any time without reason or disadvantage. The study was conducted in accordance
-with the Declaration of Helsinki. Under the regulations of the István Széchenyi Economics and
-Management Doctoral School, formal ethics-committee approval was not required for this interview
-study. Personal data were stored separately from the analysed data and kept inaccessible to third
-parties; contact details were deleted after the study, and only non-identifiable data are retained.
+with the Declaration of Helsinki. The research ethics of the study were reviewed and approved by the
+University of Sopron (Office of the Vice Rector), Hungary, under reference RT-6143/2026; this
+retrospective assessment, issued on 26 November 2026, raised no ethical objections to the study or to
+the use of its data. Only paraphrased, pseudonymised data were used for the computational analysis,
+and co-authors and expert raters were bound to confidentiality with no access to the original data.
+The coding list and remaining personal data will be deleted on completion of the doctorate, while the
+pseudonymised transcripts, non-personal data and the signed consent declarations are retained securely
+for ten years.
 
 ## License
 The released data — the category system, the screened passage subset, and all contents of `results/`
